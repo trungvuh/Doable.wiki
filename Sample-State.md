@@ -1,9 +1,9 @@
 # Sample State
 
-`{
-    entities: {
-    businesses: {
-      1: {
+`{  
+    entities: {  
+    businesses: {  
+      1: {  
         id: 1,
         name: 'Sinaloa',
         rating: 4.5,
