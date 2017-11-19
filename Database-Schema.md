@@ -35,7 +35,7 @@
 |id             | integer   | not null, primary key |
 |name           | string    | not null |
 |info           | text      | not null |
-|rating         | integer   | not null |
+|rating         | integer   | not null, inclusion (1..5) |
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
