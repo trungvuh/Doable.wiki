@@ -17,12 +17,14 @@
         name: 'How to create a costume cosplay',
         description: '1st Step, 2nd Step, 3rd Step, etc.',
         img_url: "https://cdn2.ettoday.net/images/283/d283398.jpg"
+        comment_ids:[2,4,6]
       },
       3: {
         id: 3,
         name: 'How to make a croissant ',
         description: '1st Step, 2nd Step, 3rd Step, etc.',
         img_url: "https://gailsbread.co.uk/order/94-thickbox_default/croissant.jpg"
+        comment_ids:[1,8]
       },
     },
     comments: {
