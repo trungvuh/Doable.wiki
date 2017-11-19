@@ -11,7 +11,7 @@
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
-## dishes
+## items
 
 |column         | data type | details |
 |---------------|-----------|---------|
