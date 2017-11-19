@@ -52,9 +52,9 @@
         id: 2,
         username: "Roger"
       }
-    }
-  },  
-
+    } 
+  } 
+  
   ui: {
     loading: true/false
   },
