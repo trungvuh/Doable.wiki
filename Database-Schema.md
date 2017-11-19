@@ -19,11 +19,8 @@
 |name           | string    | not null |
 |img_url        | string    | not null |
 |description    | text      | not null |
-|creator_id     | integer   | not null, indexed, foreign key |
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
-
-* creator_id references users
 
 ## comments
 
