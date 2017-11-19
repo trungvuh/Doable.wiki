@@ -1,6 +1,7 @@
 # Sample State  
  
-   `{  
+   
+`{  
 
     entities: {  
     projects: {  
