@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/AaAHomePage.png)
+![](AroundaA/app/assets/images/AaAHomePage.png)
