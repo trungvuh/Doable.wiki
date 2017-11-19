@@ -10,6 +10,7 @@
         name: 'How to make an infinity table',
         description: '1st Step, 2nd Step, 3rd Step, etc.',
         img_url: "https://i.ytimg.com/vi/lMyDqoI4KII/maxresdefault.jpg"
+        comment_ids:[3,5,7]
       },
       2: {
         id: 2,
