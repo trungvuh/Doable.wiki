@@ -57,15 +57,15 @@
     }  
     ui: {
     loading: true/false
-  },
-  errors: {
-    login: ["Invalid Username or Password Combination"],
-    commentForm: ["Body can not be blank."]
-  },
-  session: {
-    currentUser: {
-      id: 2,
-      username: "Roger",
+    },
+    errors: {
+      login: ["Invalid Username or Password Combination"],
+      commentForm: ["Body can not be blank."]
+    },
+    session: {
+      currentUser: {
+        id: 2,
+       username: "Roger",
+      }
     }
-  }
-}`
+  }`
