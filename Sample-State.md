@@ -1,6 +1,6 @@
 # Sample State
 
-{
+`{
     entities: {
     businesses: {
       1: {
@@ -90,4 +90,4 @@
       img_url: "https://something.com/somePhoto"
     }
   }
-}
+}`
