@@ -5,8 +5,9 @@ Welcome to the AroundaA wiki!
 + [Wireframes](Wireframes)
 + [Database Schema](Database-Schema)
 + [Routes](Routes)
-+ [Component Hierarchy](Component-Hierarchy)
 + [Sample State](Sample-State)
++ [Component Hierarchy](Component-Hierarchy)
+
 
 
 
