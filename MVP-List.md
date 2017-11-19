@@ -7,9 +7,9 @@ MVP Checklist
 **3. Hosting on Heroku**
 
 **4. Items(dishes)/ Stores**
-* • Adequate styling
-* • Smooth, bug-free navigation
-* • Adequate and appropriate seeds to demonstrate the feature
+*  Adequate styling
+*  Smooth, bug-free navigation
+*  Adequate and appropriate seeds to demonstrate the feature
 
 5. 
 • Adequate styling
