@@ -13,29 +13,24 @@
 * `POST` `/api/session` - log in
 * `DELETE` `/api/session` - log out
 
-### `items`
-* `GET` `/api/items` - returns search-relevant items
-* `GET` `/api/items/:id` - returns an item
-* `POST` `/api/items` - creates an item
-* `PATCH` `/api/items/:id` - edits an item
-* `DELETE` `/api/items/:id` - removes an item
+### `projects`
+* `GET` `/api/projects` - returns search-relevant projects
+* `GET` `/api/projects/:id` - returns a project
+* `POST` `/api/projects` - creates a projects
+* `PATCH` `/api/projects/:id` - edits a project
+* `DELETE` `/api/projects/:id` - removes a project
 
-### `stores`
-* `GET` `/api/stores` - returns search-relevant stores
-* `GET` `/api/stores/:id` - returns a store
-
-### `reviews`
-* `GET` `/api/reviews` - returns search-relevant reviews
-* `POST` `/api/reviews` - creates a review
-* `PATCH` `/api/reviews/:id` - edits a review
-* `DELETE` `/api/reviews/:id` - removes a review
+### `comments`
+* `POST` `/api/comments` - creates a comment
+* `PATCH` `/api/comments/:id` - edits a comment
+* `DELETE` `/api/comments/:id` - removes a comment
 
 ## Frontend Routes
 
 * `/` - Home Page
 * `/login`
 * `/signup`
-* `/items/new` - create new item
-* `/items/:itemId` - item show page
-* `/items/:itemId/edit` - edit an item
-* `/stores/storeId` - store show page
+* `/search` - during search
+* `/projects/new` - create new project
+* `/projects/:projectId` - project show page
+* `/projects/:projectId/edit` - edit a project
