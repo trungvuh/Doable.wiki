@@ -1,6 +1,7 @@
 # Sample State
 
 `{  
+
     entities: {  
     businesses: {  
       1: {  
