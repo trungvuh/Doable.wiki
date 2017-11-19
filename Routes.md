@@ -1,9 +1,11 @@
 # Routes
 
 ## HTML
+
 * `GET /` `StaticPagesController#root`
 
 ## API Endpoints
+
 ### `users`
 * `POST` `/api/users` - sign up
 
@@ -27,3 +29,13 @@
 * `POST` `/api/reviews` - creates a review
 * `PATCH` `/api/reviews/:id` - edits a review
 * `DELETE` `/api/reviews/:id` - removes a review
+
+## Frontend Routes
+
+* `/` - Home Page
+* `/login`
+* `/signup`
+* `/items/new` - create new item
+* `/items/:itemId` - item show page
+* `/items/:itemId/edit` - edit an item
+* `/stores/storeId` - store show page
