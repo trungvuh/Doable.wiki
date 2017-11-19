@@ -41,7 +41,7 @@
 
 * info contains information such as address, business hours, and description
 
-## comments
+## reviews
 
 |column         | data type | details |
 |---------------|-----------|---------|
