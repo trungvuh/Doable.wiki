@@ -1,12 +1,12 @@
 MVP Checklist
 
-1. New account creation, login, and guest/demo login
+**1. New account creation, login, and guest/demo login**
 
-2. A production README 
+**2. A production README** 
 
-3. Hosting on Heroku
+**3. Hosting on Heroku**
 
-4. Items(dishes)/ Stores
+**4. Items(dishes)/ Stores**
 • Adequate styling
 • Smooth, bug-free navigation
 • Adequate and appropriate seeds to demonstrate the feature
