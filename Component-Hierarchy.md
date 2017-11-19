@@ -16,7 +16,7 @@
       - State: `projects`
 
 
-##Projects
+## Projects
 
 * `ProjectsIndexContainer` + `ProjectsIndex`
   + Route: `/` (homepage)
