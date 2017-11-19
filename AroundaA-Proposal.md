@@ -2,8 +2,11 @@ Welcome to the AroundaA wiki!
 
 
 + [MVP List](MVP-List)
-+ [Database Schema](Database-Schema)
-+ [Routes](Routes)
-+ [Sample State](Sample-State)
-+ [Component Hierarchy](Component-Hierarchy)
 + [Wireframes](Wireframes)
++ [Component Hierarchy](Component-Hierarchy)
++ [Sample State](Sample-State)
++ [Routes](Routes)
++ [Database Schema](Database-Schema)
+
+
+
