@@ -6,74 +6,51 @@
     projects: {  
       1: {  
         id: 1,
-        name: 'Sinaloa',
-        rating: 4.5,
-        address: '6432 Folsom, San Francisco, CA',
-        phone: '(415) 456-6789',
-        type: ['Food Truck', 'Tacos'],
-        coord: {lat:134.0, lon:-123.23},
-        img: "https://s3-media4.fl.yelpcdn.com/bphoto/V2bBS5h7ODJekGbD1DtDGw/o.jpg"
+        name: 'How to make an infinity table',
+        description: '1st Step, 2nd Step, 3rd Step, etc.',
+        img_url: "https://i.ytimg.com/vi/lMyDqoI4KII/maxresdefault.jpg"
       },
       2: {
         id: 2,
-        name: 'Jamba Juice',
-        rating: 4.5,
-        address: '6456 Folsom, San Francisco, CA',
-        phone: '(415) 336-6789',
-        type: ['Drinks', 'Stuff'],
-        coord: {lat:134.0, lon:-123.23},
-        img: "https://s3-media3.fl.yelpcdn.com/bphoto/06prhrofAAabbZfJJsILfg/o.jpg",
-        moreInfo: {
-          Reservations: false,
-          Delivery: false,
-          Take_Out: true,
-          Credit_Cards: false,
-          Apple_Pay: false,
-          Android_Pay: false,
-          Good_For: ['Lunch', 'Dinner', 'Late Night'],
-          Parking: ['Street', 'Private Lot']
-          Bike_Parking: true
-        }
+        name: 'How to create a costume cosplay',
+        description: '1st Step, 2nd Step, 3rd Step, etc.',
+        img_url: "https://cdn2.ettoday.net/images/283/d283398.jpg"
       },
       3: {
         id: 3,
-        name: 'I-Tea',
-        rating: 4.5,
-        address: '777 Park, Alameda, CA',
-        phone: '(510) 533-5957',
-        type: ['Boba', 'Taiwanese Drinks'],
-        coord: {lat:133.0, lon:-123.23},
-        img: "https://s3-media3.fl.yelpcdn.com/bphoto/06prhrofAAabbZfJJsILfg/o.jpg"
-      }
+        name: 'How to make a croissant ',
+        description: '1st Step, 2nd Step, 3rd Step, etc.',
+        img_url: "https://gailsbread.co.uk/order/94-thickbox_default/croissant.jpg"
+      },
     },
-    reviews: {
+    comments: {
       1: {
         id: 1,
         author: {
           id: 4,
-          username: "John"
+          username: "Bob"
         },
-        biz_id: 56,
-        body: "The food was absolutely amazing!"
+        project_id: 3,
+        body: "The croissant was absolutely amazing!"
       },
       2: {
         id: 2,
         author: {
-          id: 7,
-          username: "dianeMariel"
+          id: 1,
+          username: "Annchi"
         },
-        biz_id: 2,
-        body: "Not sure if I'll ever go back."
+        project_id: 2,
+        body: "That is my favorite character"
       }
     },
     users: {
       1: {
         id: 1,
-        username: "chewbaccaJerky"
+        username: "Annchi"
       },
       2: {
         id: 2,
-        username: "dianeMariel"
+        username: "Roger"
       }
     }
   },  
@@ -82,14 +59,13 @@
     loading: true/false
   },
   errors: {
-    login: ["Invalid Credentials"],
-    reviewForm: ["Body cannot be blank."]
+    login: ["Invalid Username or Password Combination"],
+    commentForm: ["Body can not be blank."]
   },
   session: {
     currentUser: {
       id: 2,
-      username: "dianeMariel",
-      img_url: "https://something.com/somePhoto"
+      username: "Roger",
     }
   }
 }`
