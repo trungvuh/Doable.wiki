@@ -9,3 +9,6 @@
 
 ### Store Page
 ![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/app/assets/images/AaA_StorePage.png)
+
+### Create Item Page
+![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/app/assets/images/AaA_CreateItemPage.png)
