@@ -53,9 +53,8 @@
         username: "Roger"
       }
     } 
-    } 
-  
-  ui: {
+    }  
+    ui: {
     loading: true/false
   },
   errors: {
