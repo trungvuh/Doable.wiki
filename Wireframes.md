@@ -1,14 +1,11 @@
+### Home Page 
+![](https://raw.githubusercontent.com/trungvuh/Doable/master/app/assets/images/Doable_Homepage.png)
+
 ### Session Form
-![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/app/assets/images/AaAHomePage.png)
+![](https://raw.githubusercontent.com/trungvuh/Doable/master/app/assets/images/Doable_session_form.png)
 
-### Home Page (showing Item, same for Store)
-![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/app/assets/images/AaAHomePage_LoggedIn.png)
+### Project Show Page
+![](https://raw.githubusercontent.com/trungvuh/Doable/master/app/assets/images/Doable_project_show_page.png)
 
-### Item Page 
-![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/app/assets/images/AaA_ItemPage.png)
-
-### Store Page
-![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/app/assets/images/AaA_StorePage.png)
-
-### Create Item Page
-![](https://raw.githubusercontent.com/trungvuh/AroundaA/master/app/assets/images/AaA_CreateItemPage.png)
+### User Show Page
+![](https://raw.githubusercontent.com/trungvuh/Doable/master/app/assets/images/Doable_user_show_page.png)
