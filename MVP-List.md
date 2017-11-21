@@ -18,15 +18,14 @@
 *  Smooth, bug-free navigation
 *  Adequate and appropriate seeds to demonstrate the feature
 
-**6. Adding photos/videos to projects**
-*  User can also add photos/videos to project.
-*  Adequate styling
-*  Smooth, bug-free navigation
-*  Adequate and appropriate seeds to demonstrate the feature
-
-**7. Search for projects**
+**6. Search for projects**
 *  User can search for projects by keyword.
 *  Adequate styling
 *  Smooth, bug-free navigation
 *  Adequate and appropriate seeds to demonstrate the feature
 
+**7. Adding photos/videos to projects**
+*  User can also add photos/videos to project.
+*  Adequate styling
+*  Smooth, bug-free navigation
+*  Adequate and appropriate seeds to demonstrate the feature
