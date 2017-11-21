@@ -11,6 +11,8 @@
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
+`has_many` `:projects`
+
 ## projects
 
 |column         | data type | details |
