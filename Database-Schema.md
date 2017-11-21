@@ -11,7 +11,7 @@
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
-`has_many` `:projects`
+`has_many` `:comments`
 
 ## projects
 
@@ -24,6 +24,8 @@
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
+`has_many` `:comments`
+
 ## comments
 
 |column         | data type | details |
@@ -31,9 +33,12 @@
 |id             | integer   | not null, primary key |
 |body           | string    | not null |
 |author_id      | integer   | not null, indexed, foreign key |
-|project_id       | integer   | not null, indexed, foreign key |
+|project_id     | integer   | not null, indexed, foreign key |
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
 * author_id references users
 * project_id references projects
+
+`belongs_to` `:user`
+`belongs_to` `:project`
