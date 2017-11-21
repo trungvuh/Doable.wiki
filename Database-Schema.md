@@ -41,5 +41,4 @@
 * project_id references projects
 
 `belongs_to` `:user`  
-
 `belongs_to` `:project`
