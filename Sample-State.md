@@ -1,8 +1,7 @@
 # Sample State  
  
-   
-`{  
-
+```js   
+{  
     entities: {  
     projects: {  
       1: {  
@@ -71,4 +70,4 @@
        username: "Roger",
       }
     }
-  }`
+  }
