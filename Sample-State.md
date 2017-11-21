@@ -2,7 +2,7 @@
  
 ```js   
 {  
-    entities: {  
+  entities: {  
     projects: {  
       1: {  
         id: 1,
@@ -56,18 +56,18 @@
         username: "Roger"
       }
     } 
-    }  
-    ui: {
+  }  
+  ui: {
     loading: true/false
-    },
-    errors: {
-      login: ["Invalid Username or Password Combination"],
-      commentForm: ["Body can not be blank."]
-    },
-    session: {
-      currentUser: {
-        id: 2,
-       username: "Roger",
-      }
+  },
+  errors: {
+    login: ["Invalid Username or Password Combination"],
+    commentForm: ["Body can not be blank."]
+  },
+  session: {
+    currentUser: {
+      id: 2,
+     username: "Roger",
     }
   }
+}
