@@ -42,9 +42,6 @@
 
 ## Project Search
 
-* `ProjectSearchIndexContainer` + `ProjectSearchIndex`
+* `ProjectSearch`
   + Route `/`
-  + State: `ui`
-  + Components:
-    - `ProjectSearchIndexItem`
-    - State: none (will be made with separate ajax)
+  + State: none (will be made with separate ajax)
