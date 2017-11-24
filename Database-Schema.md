@@ -12,6 +12,7 @@
 |updated_at     | datetime  | not null |
 
 `has_many` `:comments`
+`has_many` `:projects`
 
 ## projects
 
@@ -25,7 +26,10 @@
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
+* creator_id references `users`
+
 `has_many` `:comments`
+`belongs_to` `:user`
 
 ## comments
 
@@ -38,8 +42,8 @@
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
 
-* author_id references users
-* project_id references projects
+* author_id references `users`
+* project_id references `projects`
 
 `belongs_to` `:user`  
 `belongs_to` `:project`
