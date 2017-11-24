@@ -12,20 +12,20 @@
 *  Smooth, bug-free navigation
 *  Adequate and appropriate seeds to demonstrate the feature
 
-**5. Commenting on projects**
+**5. Adding photos/videos to projects**
+*  User can also add photos/videos to project.
+*  Adequate styling
+*  Smooth, bug-free navigation
+*  Adequate and appropriate seeds to demonstrate the feature
+
+**6. Commenting on projects**
 *  User can leave a comment on any projects.
 *  Adequate styling
 *  Smooth, bug-free navigation
 *  Adequate and appropriate seeds to demonstrate the feature
 
-**6. Search for projects**
+**7. Search for projects**
 *  User can search for projects by keyword.
-*  Adequate styling
-*  Smooth, bug-free navigation
-*  Adequate and appropriate seeds to demonstrate the feature
-
-**7. Adding photos/videos to projects**
-*  User can also add photos/videos to project.
 *  Adequate styling
 *  Smooth, bug-free navigation
 *  Adequate and appropriate seeds to demonstrate the feature
