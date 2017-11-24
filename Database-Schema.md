@@ -19,7 +19,7 @@
 |column         | data type | details |
 |---------------|-----------|---------|
 |id             | integer   | not null, primary key |
-|name           | string    | not null |
+|title          | string    | not null |
 |description    | text      | not null |
 |category       | string    | not null |
 |img_url        | string    | not null |
