@@ -20,8 +20,9 @@
 |---------------|-----------|---------|
 |id             | integer   | not null, primary key |
 |name           | string    | not null |
-|img_url        | string    | not null |
 |description    | text      | not null |
+|category       | string    | not null |
+|img_url        | string    | not null |
 |creator_id     | integer   | not null, indexed, foreign key |
 |created_at     | datetime  | not null |
 |updated_at     | datetime  | not null |
